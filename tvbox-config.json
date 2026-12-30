@@ -1,0 +1,24 @@
+{
+  "ads": [],
+  "lives": [
+    {
+      "epg": "https://epg.pw/xmltv/epg_CN.xml",
+      "name": "中国频道",
+      "playerType": 1,
+      "type": 0,
+      "url": "https://iptv-org.github.io/iptv/countries/cn.m3u"
+    },
+    {
+      "epg": "https://epg.pw/xmltv/epg_CN.xml",
+      "name": "中文频道",
+      "playerType": 1,
+      "type": 0,
+      "url": "https://iptv-org.github.io/iptv/languages/zho.m3u"
+    }
+  ],
+  "parses": [],
+  "rules": [],
+  "sites": [],
+  "spider": "",
+  "wallpaper": ""
+}
